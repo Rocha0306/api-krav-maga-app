@@ -1,25 +1,30 @@
-# KravConnect
+# KravConnect API — Go
 
-API REST desenvolvida para a plataforma KravConnect, com duas implementações independentes: uma em **Go** e outra em **Java com Spring Boot**.
+Backend REST do KravConnect, plataforma de gestão para academias de Krav Maga.
 
-## Funcionalidades
+Projeto desenvolvido e utilizado em produção, responsável pela comunicação entre o frontend e os serviços da aplicação.
 
-- Gerenciamento de usuários.
-- Autenticação e autorização com JWT.
-- Integração com banco de dados.
-- Envio de e-mails.
-- Gerenciamento das funcionalidades da plataforma.
+**Frontend:** https://kravconnect.vercel.app  
+**API:** https://api-krav-maga-app.onrender.com
 
-## Implementações
+### Stack
+- Go
+- net/http
+- MySQL + GORM
+- Redis
+- MongoDB
+- JWT
+- SMTP
 
-| Linguagem | Tecnologias principais | Repositório |
-|---|---|---|
-| Go | Go, GORM, MySQL, Redis, MongoDB, JWT | [api-krav-maga-app](https://github.com/Rocha0306/api-krav-maga-app) |
-| Java | Java 21, Spring Boot, Spring Security, JPA, PostgreSQL, Flyway, JWT | [BackEndKravMagaApp](https://github.com/Rocha0306/BackEndKravMagaApp) |
+### Funcionalidades
+- Cadastro, autenticação e recuperação de senha.
+- Gestão de academias, alunos, professores e instrutores.
+- Convites e solicitações de entrada.
+- Gerenciamento de aulas e presença por GPS.
+- Catálogo de produtos.
+- Pagamentos e integração com Pix.
 
-## Executando o projeto
-
-### Go
+### Executar localmente
 
 ```bash
 git clone https://github.com/Rocha0306/api-krav-maga-app.git
@@ -28,20 +33,6 @@ go mod download
 go run .
 ```
 
-Configure as conexões com os serviços necessários antes de executar.
+Configure as conexões com MySQL, Redis e MongoDB antes de executar.
 
-### Java / Spring Boot
-
-```bash
-git clone https://github.com/Rocha0306/BackEndKravMagaApp.git
-cd BackEndKravMagaApp
-./mvnw spring-boot:run
-```
-
-**Requisitos:** Java 21 e PostgreSQL.
-
-Configure as credenciais do banco de dados e do serviço de e-mail antes de executar.
-
----
-
-**Frontend:** [KravConnect](https://github.com/Rocha0306)
+Servidor padrão: `localhost:8080`.
