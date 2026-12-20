@@ -22,17 +22,4 @@ Projeto desenvolvido e utilizado em produção, responsável pela comunicação 
 - Convites e solicitações de entrada.
 - Gerenciamento de aulas e presença por GPS.
 - Catálogo de produtos.
-- Pagamentos e integração com Pix.
-
-### Executar localmente
-
-```bash
-git clone https://github.com/Rocha0306/api-krav-maga-app.git
-cd api-krav-maga-app
-go mod download
-go run .
-```
-
-Configure as conexões com MySQL, Redis e MongoDB antes de executar.
-
-Servidor padrão: `localhost:8080`.
+- Pagamentos e integração com Pix
